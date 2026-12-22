@@ -29,6 +29,7 @@ MeuMotor é uma aplicação Laravel para organizar veículos, acompanhar despesa
 - Livewire 3, Volt e Flux para autenticação, configurações e componentes.
 - Blade, CSS próprio em `public/css` e JavaScript próprio em `public/js`.
 - Vite, Tailwind CSS 4 e Chart.js para os gráficos do painel.
+- Docker multi-stage com PHP 8.2, Apache, Composer e Node.js para montar a imagem; Docker Compose inicia a aplicação localmente.
 - Laravel Excel `3.1.70` para gerar planilhas. Essa versão é usada por compatibilidade com PHP 8.2; a linha 3.1 é legada e recebe apenas correções de segurança.
 - Azure Blob Storage por meio do driver `azure-oss/storage-blob-laravel` para comprovantes de despesas.
 - SQLite no `.env.example`; o Laravel também pode usar PostgreSQL ou outro banco suportado.
@@ -109,6 +110,38 @@ npm run dev
 ```
 
 Abra a URL mostrada pelo `artisan serve` e crie uma conta pela tela de cadastro.
+
+## Execução local com Docker
+
+O `Dockerfile` monta uma imagem com as dependências PHP de produção e os arquivos de frontend compilados. O `docker-compose.yml` usa essa imagem para executar a aplicação localmente na porta `8080`. O banco Supabase e o Azure Blob Storage continuam sendo serviços externos; o Compose não inicia containers para eles.
+
+Pré-requisitos: Docker Desktop instalado e iniciado, além de um arquivo `.env` configurado com a chave da aplicação, banco de dados e serviços externos. O Compose carrega esse arquivo no container em tempo de execução; ele não é copiado para a imagem.
+
+No PowerShell, na raiz do projeto, execute:
+
+```powershell
+$env:COMPOSE_DISABLE_ENV_FILE = '1'
+docker compose up --build
+```
+
+`COMPOSE_DISABLE_ENV_FILE` impede que o Compose tente interpretar as variáveis do `.env` para interpolação do próprio arquivo Compose. O `env_file` do serviço usa o formato `raw`, então valores como senhas com `$` são preservados ao serem carregados no container. Mantenha esse terminal aberto e acesse [http://localhost:8080](http://localhost:8080).
+
+Para encerrar, pressione `Ctrl+C` no terminal e execute:
+
+```powershell
+docker compose down
+Remove-Item Env:COMPOSE_DISABLE_ENV_FILE
+```
+
+Como não há volume montado para o código, alterações nos arquivos da aplicação exigem reconstruir e iniciar a imagem novamente com `docker compose up --build`. Para desenvolvimento com atualização ao vivo do Vite, use o fluxo sem Docker descrito acima (`composer run dev`).
+
+### Publicação no Render
+
+O Render pode construir a aplicação diretamente pelo `Dockerfile`; o Compose é destinado ao uso local. Crie um Web Service com runtime Docker, usando `./Dockerfile`. O Apache escuta na porta `10000`, que é a porta configurada na imagem. Consulte a [documentação de deploy com Docker do Render](https://render.com/docs/docker).
+
+Cadastre as variáveis de produção no painel do Render, incluindo as configurações do Laravel, conexão PostgreSQL do Supabase e Azure Blob Storage. Não envie o `.env` para a imagem nem publique credenciais no repositório. Configure `APP_ENV=production`, `APP_DEBUG=false` e `APP_KEY` com uma chave válida de produção. Execute as migrations de produção com `php artisan migrate --force` antes de disponibilizar a versão atualizada.
+
+O container inicia o Apache; ele não inicia o scheduler do Laravel. Para enviar lembretes por e-mail em produção, configure um processo agendado compatível com o plano de hospedagem para executar `php artisan schedule:run` a cada minuto. Verifique os limites atuais do plano gratuito do Render antes de depender dele para tarefas agendadas ou disponibilidade contínua.
 
 ## Catálogo FIPE de veículos
 
