@@ -1,0 +1,27 @@
+services:
+  meumotor_php:
+    # Constrói a imagem final da aplicação usando o Dockerfile existente.
+    build:
+      context: .
+      target: app
+
+    # Disponibiliza o container Laravel em http://localhost:8080.
+    ports:
+      - "8080:10000"
+
+    # Carrega as credenciais locais ao iniciar; o formato raw preserva cifrões.
+    # Defina COMPOSE_DISABLE_ENV_FILE=1 ao executar o Compose para evitar que ele
+    # tente expandir variáveis no arquivo .env do projeto.
+    env_file:
+      - path: .env
+        format: raw
+
+    # Estas configurações locais sobrescrevem os valores do .env quando necessário.
+    environment:
+      APP_ENV: local
+      APP_DEBUG: "true"
+      APP_URL: http://localhost:8080
+      LOG_CHANNEL: stderr
+      PORT: 10000
+
+    restart: unless-stopped

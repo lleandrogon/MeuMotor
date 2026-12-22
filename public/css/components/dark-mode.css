@@ -1,0 +1,705 @@
+.dark body.app-page,
+.dark [data-flux-main],
+.dark .dashboard-page,
+.dark .vehicle-page {
+    background-color: #151515 !important;
+    color: #f2f2f2;
+}
+
+.dark .app-sidebar {
+    border-color: #3b2929 !important;
+    background: linear-gradient(165deg, #261b1b 0%, #211819 52%, #1a1515 100%) !important;
+    color: #f2eeee;
+}
+
+.app-mobile-header {
+    border-bottom: 1px solid #e5e5e5;
+    background: #fff;
+    color: #292929;
+}
+
+.dark .app-mobile-header {
+    border-bottom-color: #363030;
+    background: #1b1818 !important;
+    color: #f2eeee;
+    color-scheme: dark;
+}
+
+.dark .app-mobile-header [data-flux-sidebar-toggle],
+.dark .app-mobile-header [data-flux-profile] {
+    color: #f2eeee !important;
+}
+
+.dark .app-mobile-header [data-flux-sidebar-toggle]:hover,
+.dark .app-mobile-header [data-flux-profile]:hover {
+    background: #382424 !important;
+}
+
+.dark .app-brand__mark {
+    border-color: #493131;
+    background: #f7f5f4;
+}
+
+.dark .app-brand__wordmark {
+    color: #f7eeee;
+}
+
+.dark .app-sidebar__navigation-group > div:first-child > div {
+    color: #c2a5a3 !important;
+}
+
+.dark .app-sidebar [data-flux-navlist-item] {
+    border-color: rgb(255 255 255 / 8%) !important;
+    background: rgb(255 255 255 / 3%);
+    color: #ded5d4 !important;
+}
+
+.dark .app-sidebar [data-flux-navlist-item]:hover {
+    border-color: #6c3938 !important;
+    background: #382424 !important;
+    color: #ffaaa5 !important;
+}
+
+.dark .app-sidebar [data-flux-navlist-item][data-current] {
+    border-color: #713837 !important;
+    background: linear-gradient(100deg, #482524, #352020) !important;
+    color: #ffaaa5 !important;
+}
+
+.dark .app-sidebar [data-flux-profile]:hover {
+    background: #382424 !important;
+}
+
+html.dark .app-user-menu,
+html.dark ui-menu[popover].app-user-menu,
+html.dark body ui-menu[data-flux-menu].app-user-menu,
+.dark ui-menu[data-flux-menu].app-user-menu {
+    border-color: #494141 !important;
+    background: #242020 !important;
+    background-color: #242020 !important;
+    color: #f2eeee !important;
+    box-shadow: 0 14px 38px rgba(0, 0, 0, .4);
+    color-scheme: dark;
+}
+
+html.dark .app-user-menu [data-flux-menu-item],
+html.dark .app-user-menu .font-semibold {
+    color: #eee7e6 !important;
+}
+
+html.dark .app-user-menu [data-flux-menu-item]:hover,
+html.dark .app-user-menu [data-flux-menu-item][data-active] {
+    background: #3b2929 !important;
+    color: #ffaaa5 !important;
+}
+
+html.dark .app-user-menu [data-flux-menu-separator] {
+    background: #494141 !important;
+    background-color: #494141 !important;
+}
+
+html.dark .app-user-menu .text-zinc-400,
+html.dark .app-user-menu .text-xs {
+    color: #b8aaaa !important;
+}
+
+html.dark .app-user-menu .bg-neutral-200 {
+    background: #493333 !important;
+    color: #fff !important;
+}
+
+.dark .dashboard-page,
+.dark .vehicle-page {
+    color: #f2f2f2;
+}
+
+.dark .dashboard-chart-card {
+    border-color: rgba(255, 255, 255, .1);
+    background: #202020;
+}
+
+.dark .dashboard-chart-card__heading h2 {
+    color: #f2f2f2;
+}
+
+.dark .dashboard-chart-card__empty {
+    color: #b9b0af;
+}
+
+.dark .dashboard-filter {
+    border-color: rgba(255, 255, 255, .1);
+    background: #202020;
+}
+
+.dark .dashboard-filter__copy label {
+    color: #f2f2f2;
+}
+
+.dark .dashboard-filter__copy span {
+    color: #b9b0af;
+}
+
+.dark .dashboard-filter__controls select {
+    border-color: #514747;
+    background: #292424;
+    color: #f2eeee;
+    color-scheme: dark;
+}
+
+.dark .dashboard-filter__export {
+    border-color: #713837;
+    background: #382322;
+    color: #ffaaa5;
+}
+
+.dark .dashboard-filter__export:hover {
+    border-color: #a54a46;
+    background: #482524;
+    color: #ffd1ce;
+}
+
+.dark .dashboard-header h1,
+.dark .dashboard-section__heading h2,
+.dark .dashboard-stat > strong,
+.dark .dashboard-expense__details strong,
+.dark .dashboard-expense__amount,
+.dark .dashboard-empty h3,
+.dark .vehicle-page__header h1,
+.dark .vehicle-field,
+.dark .expense-summary > strong,
+.dark .expense-card__heading h2,
+.dark .expense-card__amount,
+.dark .reminder-card__title-row h2,
+.dark .vehicle-card__details h2,
+.dark .vehicle-empty h2 {
+    color: #f2f2f2;
+}
+
+.dark .dashboard-header p,
+.dark .dashboard-stat__label,
+.dark .dashboard-stat__caption,
+.dark .dashboard-section__heading > a,
+.dark .dashboard-expense__details span,
+.dark .dashboard-expense time,
+.dark .dashboard-empty p,
+.dark .vehicle-page__back,
+.dark .vehicle-page__header p,
+.dark .vehicle-field > span small,
+.dark .expense-summary__label,
+.dark .expense-summary__count,
+.dark .expense-card__meta,
+.dark .expense-card__notes,
+.dark .reminder-card__criteria,
+.dark .reminder-card__vehicle,
+.dark .reminder-card__notes,
+.dark .vehicle-garage__summary,
+.dark .vehicle-card__subtitle,
+.dark .vehicle-card__meta,
+.dark .vehicle-empty p,
+.dark .vehicle-form__footer p,
+.dark .reminder-form__hint {
+    color: #aaa;
+}
+
+.dark .expense-overview__clear,
+.dark .expense-overview__results-heading span {
+    color: #aaa;
+}
+
+.dark .expense-overview__results-heading h2 {
+    color: #f2f2f2;
+}
+
+.dark .expense-overview__clear:hover {
+    color: #ffaaa5;
+}
+
+.dark .expense-overview__summary > div {
+    border-color: #363636;
+    background: #202020;
+}
+
+.dark .expense-analysis__card {
+    border-color: #363636;
+    background: #202020;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, .2);
+}
+
+.dark .expense-analysis__heading h2 {
+    color: #f2f2f2;
+}
+
+.dark .expense-analysis__empty {
+    color: #aaa;
+}
+
+.dark .expense-overview__summary span {
+    color: #aaa;
+}
+
+.dark .expense-overview__summary strong {
+    color: #f2f2f2;
+}
+
+.dark .dashboard-stat,
+.dark .dashboard-expense-list,
+.dark .vehicle-form,
+.dark .expense-summary,
+.dark .expense-card,
+.dark .reminder-card,
+.dark .vehicle-card {
+    border-color: #363636;
+    background: #202020;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, .2);
+}
+
+.dark .dashboard-expense + .dashboard-expense {
+    border-color: #363636;
+}
+
+.dark .dashboard-stat__icon {
+    background: #303030;
+    color: #ddd;
+}
+
+.dark .dashboard-stat__icon--red,
+.dark .dashboard-expense__mark,
+.dark .expense-card__icon,
+.dark .reminder-card__mark,
+.dark .vehicle-card__mark,
+.dark .vehicle-empty__icon {
+    background: #3b2424;
+    color: #ff7771;
+}
+
+.dark .dashboard-button--secondary,
+.dark .expense-card__action,
+.dark .vehicle-card__edit {
+    border-color: #454545;
+    background: #292929;
+    color: #e7e7e7;
+}
+
+.dark .dashboard-button--secondary:hover,
+.dark .expense-card__action:hover,
+.dark .vehicle-card__edit:hover {
+    border-color: #9c3b38;
+    background: #382424;
+    color: #ffaaa5;
+}
+
+.dark .vehicle-field input,
+.dark .vehicle-field select,
+.dark .vehicle-field textarea {
+    border-color: #454545;
+    background: #181818;
+    color: #f2f2f2;
+}
+
+.dark .expense-full-tank {
+    color: #f2f2f2;
+}
+
+.dark .expense-fuel__hint {
+    color: #aaa;
+}
+
+.dark .vehicle-field input::placeholder,
+.dark .vehicle-field textarea::placeholder {
+    color: #777;
+}
+
+.dark .vehicle-form__footer {
+    border-color: #383838;
+}
+
+.dark .vehicle-button--secondary,
+.dark .odometer-entry-panel,
+.dark .odometer-chart-panel,
+.dark .odometer-reading,
+.dark .odometer-empty {
+    border-color: #393939;
+    background: #202020;
+    color: #ededed;
+}
+
+.dark .vehicle-button--secondary:hover {
+    border-color: #9c3b38;
+    background: #382424;
+    color: #ffaaa5;
+}
+
+.dark .odometer-section-heading h2,
+.dark .odometer-reading__main h3,
+.dark .odometer-empty h3 {
+    color: #f2f2f2;
+}
+
+.dark .odometer-section-heading p,
+.dark .odometer-reading__main p,
+.dark .odometer-reading__distance,
+.dark .odometer-empty p {
+    color: #aaa;
+}
+
+.dark .odometer-reading__source {
+    background: #333;
+    color: #ccc;
+}
+
+.dark .odometer-reading__source--manual {
+    background: #3b2424;
+    color: #ff7771;
+}
+
+.dark .odometer-reading__warning {
+    color: #ff7771;
+}
+
+.dark .odometer-empty {
+    border-color: #454545;
+}
+
+.dark .vehicle-notice {
+    border-color: #285738;
+    background: #17271b;
+    color: #a8e0b5;
+}
+
+.dark .expense-card__category {
+    background: #333;
+    color: #ccc;
+}
+
+.dark .expense-card__fuel-full {
+    background: #3b2424;
+    color: #ffaaa5;
+}
+
+.dark .fuel-consumption {
+    border-color: #363636;
+    background: #202020;
+}
+
+.dark .fuel-consumption__heading h2,
+.dark .fuel-consumption__metric > strong,
+.dark .fuel-consumption__chart-wrap h3 {
+    color: #f2f2f2;
+}
+
+.dark .fuel-consumption__heading p,
+.dark .fuel-consumption__interval-detail,
+.dark .fuel-consumption__chart-hint,
+.dark .fuel-consumption__empty p,
+.dark .fuel-consumption__metric > span,
+.dark .fuel-consumption__metric > small {
+    color: #aaa;
+}
+
+.dark .fuel-consumption__metric {
+    border-color: #393333;
+    background: #262121;
+}
+
+.dark .fuel-consumption__chart-wrap {
+    border-color: #393333;
+}
+
+.dark .fuel-consumption__empty {
+    background: #292424;
+}
+
+.dark .reminder-card--completed {
+    background: #1b1b1b;
+}
+
+.dark .reminder-card--completed .reminder-card__mark {
+    background: #303030;
+    color: #aaa;
+}
+
+.dark .reminder-status--completed {
+    background: #203326;
+    color: #9fd0aa;
+}
+
+.dark .reminder-status--overdue {
+    background: #3b2020;
+    color: #ffaaa5;
+}
+
+.dark .reminder-status--due_today,
+.dark .reminder-status--upcoming {
+    background: #382d1b;
+    color: #f0ca83;
+}
+
+.dark .reminder-status--on_track {
+    background: #202d3b;
+    color: #a9c9ed;
+}
+
+.dark .vehicle-empty {
+    border-color: #454545;
+    background: rgba(32, 32, 32, .7);
+}
+
+.dark .auth-page {
+    background:
+        radial-gradient(ellipse at 50% 0%, rgba(223, 33, 29, .14), transparent 34rem),
+        #151515;
+    color: #f2f2f2;
+}
+
+.dark .auth-logo-frame {
+    border-color: #383838;
+    background: #202020;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, .28);
+}
+
+.dark .auth-content {
+    border-color: #383838;
+    background: #202020;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, .3);
+}
+
+.dark .auth-heading h1,
+.dark .auth-content label {
+    color: #f2f2f2;
+}
+
+.dark .auth-heading p,
+.dark .auth-caption {
+    color: #aaa;
+}
+
+.dark .auth-content input:not([type="checkbox"]):not([type="hidden"]) {
+    border-color: #514747;
+    background: #242020;
+    color: #f2eeee;
+}
+
+html.dark .auth-content input[data-flux-control]:not([type="checkbox"]):not([type="hidden"]),
+.dark .auth-content input[data-flux-control]:not([type="checkbox"]):not([type="hidden"]) {
+    border-color: #514747 !important;
+    background: #242020 !important;
+    background-color: #242020 !important;
+    color: #f2eeee !important;
+    caret-color: #ff7771;
+    color-scheme: dark;
+    -webkit-text-fill-color: #f2eeee !important;
+}
+
+html.dark .auth-content input.auth-dark-input,
+.dark .auth-content input.auth-dark-input {
+    border-color: #514747 !important;
+    background: #242020 !important;
+    background-color: #242020 !important;
+    color: #f2eeee !important;
+    caret-color: #ff7771 !important;
+    -webkit-text-fill-color: #f2f2f2 !important;
+}
+
+html.dark .auth-content input[data-flux-control]::placeholder,
+.dark .auth-content input[data-flux-control]::placeholder {
+    color: #a99f9f !important;
+    -webkit-text-fill-color: #a99f9f !important;
+}
+
+html.dark .auth-content input.auth-dark-input:-webkit-autofill,
+html.dark .auth-content input.auth-dark-input:-webkit-autofill:hover,
+html.dark .auth-content input.auth-dark-input:-webkit-autofill:focus,
+.dark .auth-content input.auth-dark-input:-webkit-autofill,
+.dark .auth-content input.auth-dark-input:-webkit-autofill:hover,
+.dark .auth-content input.auth-dark-input:-webkit-autofill:focus {
+    border-color: #514747 !important;
+    -webkit-box-shadow: 0 0 0 1000px #242020 inset !important;
+    box-shadow: 0 0 0 1000px #242020 inset !important;
+    -webkit-text-fill-color: #f2eeee !important;
+    caret-color: #ff7771 !important;
+}
+
+.auth-content input.auth-dark-input,
+.auth-content input.auth-dark-input:-webkit-autofill,
+.auth-content input.auth-dark-input:-webkit-autofill:hover,
+.auth-content input.auth-dark-input:-webkit-autofill:focus {
+    color: #171717 !important;
+    -webkit-text-fill-color: #171717 !important;
+}
+
+html.dark .auth-content input.auth-dark-input:focus,
+.dark .auth-content input.auth-dark-input:focus {
+    border-color: #df211d !important;
+    box-shadow: 0 0 0 3px rgb(223 33 29 / 18%) !important;
+}
+
+.dark .auth-page--split > .relative > .bg-muted {
+    background: #101010;
+}
+
+.dark .welcome-page {
+    background:
+        radial-gradient(ellipse at 76% 43%, rgba(223, 33, 29, .12), transparent 34rem),
+        #151515;
+    color: #f2f2f2;
+}
+
+.dark .welcome-page .topbar,
+.dark .welcome-page .bottom {
+    border-color: #383838;
+}
+
+.dark .welcome-page .nav-link,
+.dark .welcome-page .bottom {
+    color: #aaa;
+}
+
+.dark .welcome-page .bottom strong {
+    color: #f2f2f2;
+}
+
+.dark .welcome-page .button.secondary {
+    border-color: #454545;
+    color: #f2f2f2;
+}
+
+.dark .welcome-page .button.secondary:hover {
+    border-color: #9c3b38;
+    background: #382424;
+    color: #ffaaa5;
+}
+
+.dark .welcome-page .button:not(.secondary) {
+    border-color: #df211d;
+    background: #df211d;
+    color: #fff;
+}
+
+.dark .welcome-page .button:not(.secondary):hover {
+    border-color: #bd1b17;
+    background: #bd1b17;
+    color: #fff;
+}
+
+.dark .welcome-page .brand img {
+    padding: 4px;
+    border: 1px solid #493131;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.dark .welcome-page .visual::before {
+    border-color: #383838;
+    background: radial-gradient(circle, rgba(45, 45, 45, .96) 0 44%, rgba(35, 35, 35, .5) 68%, transparent 69%);
+}
+
+.dark .welcome-page .badge {
+    border-color: #383838;
+    background: rgba(32, 32, 32, .92);
+    color: #f2f2f2;
+}
+
+.dark .welcome-page .badge-mark {
+    background: #3b2424;
+}
+
+.dark .welcome-page .note {
+    color: #aaa;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .app-page,
+    .auth-page {
+        transition: background-color .2s ease, color .2s ease;
+    }
+}
+
+html.dark input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="submit"]):not([type="button"]):not([type="reset"]):not(.auth-dark-input),
+html.dark select,
+html.dark textarea,
+html.dark input[data-flux-control]:not([type="checkbox"]):not([type="radio"]):not(.auth-dark-input),
+html.dark select[data-flux-control],
+html.dark textarea[data-flux-control] {
+    border-color: #514747 !important;
+    background: #242020 !important;
+    background-color: #242020 !important;
+    color: #f2eeee !important;
+    color-scheme: dark;
+    -webkit-text-fill-color: #f2eeee !important;
+}
+
+html.dark input:not(.auth-dark-input)::placeholder,
+html.dark textarea::placeholder {
+    color: #a99f9f !important;
+    -webkit-text-fill-color: #a99f9f !important;
+    opacity: 1;
+}
+
+html.dark input:not(.auth-dark-input):focus,
+html.dark select:focus,
+html.dark textarea:focus {
+    border-color: #df211d !important;
+    outline: none;
+    box-shadow: 0 0 0 3px rgb(223 33 29 / 18%) !important;
+}
+
+html.dark input:not(.auth-dark-input):disabled,
+html.dark select:disabled,
+html.dark textarea:disabled {
+    background-color: #302b2b !important;
+    color: #aaa1a1 !important;
+    -webkit-text-fill-color: #aaa1a1;
+    cursor: not-allowed;
+}
+
+html.dark input:not(.auth-dark-input):-webkit-autofill,
+html.dark input:not(.auth-dark-input):-webkit-autofill:hover,
+html.dark input:not(.auth-dark-input):-webkit-autofill:focus {
+    border-color: #514747 !important;
+    -webkit-box-shadow: 0 0 0 1000px #242020 inset !important;
+    box-shadow: 0 0 0 1000px #242020 inset !important;
+    -webkit-text-fill-color: #f2eeee !important;
+    caret-color: #ff7771;
+}
+
+html.dark .settings-save-button {
+    color: #fff !important;
+    -webkit-text-fill-color: #fff !important;
+    border: 0 !important;
+}
+
+html.dark dialog.delete-account-modal {
+    border: 1px solid #494141 !important;
+    background: #202020 !important;
+    background-color: #202020 !important;
+    color: #f2eeee !important;
+    color-scheme: dark;
+    box-shadow: 0 24px 70px rgb(0 0 0 / 55%) !important;
+}
+
+html.dark dialog.delete-account-modal [data-flux-heading],
+html.dark dialog.delete-account-modal [data-flux-label] {
+    color: #f2eeee !important;
+}
+
+html.dark dialog.delete-account-modal [data-flux-subheading] {
+    color: #b9b0af !important;
+}
+
+html.dark dialog.delete-account-modal [aria-label="Close modal"] {
+    color: #b9b0af !important;
+}
+
+html.dark dialog.delete-account-modal .delete-account-modal__cancel {
+    border: 1px solid #514747 !important;
+    background: #302b2b !important;
+    color: #f2eeee !important;
+    -webkit-text-fill-color: #f2eeee !important;
+}
+
+html.dark .profile-photo-field__preview,
+html.dark .profile-photo-field__initials {
+    border: 1px solid #494141;
+    background: #302b2b;
+    color: #f2eeee;
+}

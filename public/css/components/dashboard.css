@@ -1,0 +1,420 @@
+.dashboard-page {
+    min-height: calc(100vh - 4rem);
+    padding: clamp(2rem, 5vw, 4rem) clamp(1rem, 4vw, 3rem);
+    color: #171717;
+}
+
+.dashboard-page__container {
+    width: min(100%, 1120px);
+    margin: 0 auto;
+}
+
+.dashboard-header,
+.dashboard-section__heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.dashboard-header {
+    margin-bottom: 2rem;
+}
+
+.dashboard-eyebrow {
+    color: #df211d;
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .16em;
+}
+
+.dashboard-header h1 {
+    margin: .55rem 0 .45rem;
+    color: #171717;
+    font-size: clamp(2rem, 5vw, 2.8rem);
+    font-weight: 750;
+    letter-spacing: -.045em;
+    line-height: 1.1;
+}
+
+.dashboard-header p {
+    margin: 0;
+    color: #686868;
+    font-size: .98rem;
+    line-height: 1.6;
+}
+
+.dashboard-button {
+    display: inline-flex;
+    min-height: 46px;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    flex: 0 0 auto;
+    padding: .7rem 1rem;
+    border: 1px solid #df211d;
+    border-radius: 9px;
+    background: #df211d;
+    color: #fff;
+    font-size: .88rem;
+    font-weight: 700;
+    transition: background .18s ease, border-color .18s ease, transform .18s ease;
+}
+
+.dashboard-button:hover {
+    transform: translateY(-1px);
+    border-color: #bf1d19;
+    background: #bf1d19;
+    color: #fff;
+}
+
+.dashboard-button--secondary {
+    border-color: #e2dedb;
+    background: #fff;
+    color: #252525;
+}
+
+.dashboard-button--secondary:hover {
+    border-color: #df211d;
+    background: #fff8f7;
+    color: #c31d19;
+}
+
+.dashboard-filter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    margin: 0 0 1.25rem;
+    padding: 1rem 1.2rem;
+    border: 1px solid rgba(23, 23, 23, .1);
+    border-radius: 13px;
+    background: #fff;
+}
+
+.dashboard-filter__copy {
+    display: grid;
+    gap: .25rem;
+}
+
+.dashboard-filter__copy label {
+    color: #202020;
+    font-size: .9rem;
+    font-weight: 750;
+}
+
+.dashboard-filter__copy span {
+    color: #777;
+    font-size: .8rem;
+}
+
+.dashboard-filter__controls {
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+}
+
+.dashboard-filter__controls select {
+    min-width: 230px;
+    min-height: 42px;
+    padding: .55rem 2rem .55rem .75rem;
+    border: 1px solid #dedbd9;
+    border-radius: 8px;
+    background: #fff;
+    color: #252525;
+    font: inherit;
+    font-size: .85rem;
+}
+
+.dashboard-filter__submit {
+    min-height: 42px;
+    padding: .55rem .85rem;
+    border: 1px solid #df211d;
+    border-radius: 8px;
+    background: #df211d;
+    color: #fff;
+    font-size: .82rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.dashboard-filter__submit:hover {
+    border-color: #bf1d19;
+    background: #bf1d19;
+}
+
+.dashboard-filter__export {
+    display: inline-flex;
+    min-height: 42px;
+    align-items: center;
+    justify-content: center;
+    gap: .45rem;
+    padding: .55rem .85rem;
+    border: 1px solid #f2c4c1;
+    border-radius: 8px;
+    background: #fff0ef;
+    color: #c31d19;
+    font-family: inherit;
+    font-size: .82rem;
+    font-weight: 700;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: border-color .18s ease, color .18s ease, background .18s ease;
+}
+
+.dashboard-filter__export:hover {
+    border-color: #df211d;
+    background: #ffe2e0;
+    color: #a81915;
+}
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+}
+
+.dashboard-stat {
+    display: grid;
+    justify-items: start;
+    gap: .35rem;
+    padding: 1.35rem 1.5rem;
+    border: 1px solid rgba(23, 23, 23, .1);
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, .045);
+}
+
+.dashboard-stat__icon {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    margin-bottom: .35rem;
+    place-items: center;
+    border-radius: 11px;
+    background: #f1f1ef;
+    color: #444;
+    font-size: 1.1rem;
+    font-weight: 800;
+}
+
+.dashboard-stat__icon--red {
+    background: #fff0ef;
+    color: #df211d;
+    font-size: .78rem;
+}
+
+.dashboard-stat__label,
+.dashboard-stat__caption {
+    color: #777;
+    font-size: .82rem;
+}
+
+.dashboard-stat > strong {
+    color: #202020;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 750;
+    letter-spacing: -.035em;
+}
+
+.dashboard-charts {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(280px, 1fr);
+    gap: 1rem;
+    margin: 0 0 2.5rem;
+}
+
+.dashboard-chart-card {
+    min-width: 0;
+    padding: 1.35rem 1.5rem 1.5rem;
+    border: 1px solid rgba(23, 23, 23, .1);
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, .045);
+}
+
+.dashboard-chart-card__heading h2 {
+    margin: .35rem 0 1rem;
+    color: #202020;
+    font-size: 1.15rem;
+    font-weight: 750;
+}
+
+.dashboard-chart-card__canvas {
+    position: relative;
+    height: 250px;
+}
+
+.dashboard-chart-card__canvas--doughnut {
+    height: 270px;
+}
+
+.dashboard-chart-card__empty {
+    display: grid;
+    min-height: 250px;
+    margin: 0;
+    place-items: center;
+    color: #777;
+    font-size: .9rem;
+    text-align: center;
+}
+
+.dashboard-section__heading {
+    margin-bottom: 1rem;
+}
+
+.dashboard-section + .dashboard-section {
+    margin-top: 2.25rem;
+}
+
+.dashboard-section__heading h2 {
+    margin: .18rem 0 0;
+    color: #202020;
+    font-size: 1.35rem;
+    font-weight: 750;
+    letter-spacing: -.025em;
+}
+
+.dashboard-section__heading > a {
+    color: #555;
+    font-size: .85rem;
+    font-weight: 650;
+}
+
+.dashboard-section__heading > a:hover {
+    color: #df211d;
+}
+
+.dashboard-expense-list {
+    display: grid;
+    overflow: hidden;
+    border: 1px solid rgba(23, 23, 23, .1);
+    border-radius: 14px;
+    background: #fff;
+}
+
+.dashboard-expense {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    gap: .9rem;
+    padding: 1rem 1.15rem;
+}
+
+.dashboard-expense + .dashboard-expense {
+    border-top: 1px solid #efeeec;
+}
+
+.dashboard-expense__mark {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    place-items: center;
+    border-radius: 12px;
+    background: #fff0ef;
+    color: #df211d;
+    font-size: .78rem;
+    font-weight: 800;
+}
+
+.dashboard-expense__details {
+    display: grid;
+    min-width: 0;
+    flex: 1;
+    gap: .2rem;
+}
+
+.dashboard-expense__details strong {
+    overflow: hidden;
+    color: #202020;
+    font-size: .9rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.dashboard-expense__details span,
+.dashboard-expense time {
+    color: #777;
+    font-size: .78rem;
+}
+
+.dashboard-expense__amount {
+    color: #202020;
+    font-size: .9rem;
+    white-space: nowrap;
+}
+
+.dashboard-empty {
+    display: grid;
+    justify-items: start;
+    gap: .55rem;
+    padding: 1.5rem;
+    border: 1px dashed #d8d5d2;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, .75);
+}
+
+.dashboard-empty h3 {
+    margin: 0;
+    color: #202020;
+    font-size: 1.05rem;
+    font-weight: 750;
+}
+
+.dashboard-empty p {
+    max-width: 600px;
+    margin: 0 0 .5rem;
+    color: #696969;
+    font-size: .9rem;
+    line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+    .dashboard-filter {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .dashboard-filter__controls select {
+        min-width: 0;
+        flex: 1;
+    }
+
+    .dashboard-filter__controls {
+        flex-wrap: wrap;
+    }
+
+    .dashboard-charts {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-header {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .dashboard-header .dashboard-button {
+        width: 100%;
+    }
+
+    .dashboard-stats {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    .dashboard-expense {
+        flex-wrap: wrap;
+    }
+
+    .dashboard-expense time {
+        order: 3;
+        margin-left: 52px;
+    }
+
+    .dashboard-expense__amount {
+        margin-left: auto;
+    }
+}

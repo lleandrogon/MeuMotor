@@ -1,0 +1,1371 @@
+.vehicle-page {
+    box-sizing: border-box;
+    min-height: calc(100vh - 4rem);
+    padding: clamp(2rem, 5vw, 4.5rem) clamp(1rem, 4vw, 3rem);
+    color: #171717;
+}
+
+.vehicle-page__container {
+    width: min(100%, 820px);
+    min-width: 0;
+    margin: 0 auto;
+}
+
+.vehicle-page__back {
+    display: inline-flex;
+    margin-bottom: 2rem;
+    color: #686868;
+    font-size: .9rem;
+    transition: color .2s ease;
+}
+
+.vehicle-page__back:hover {
+    color: #df211d;
+}
+
+.vehicle-page__header {
+    margin-bottom: 2rem;
+}
+
+.vehicle-page__eyebrow {
+    color: #df211d;
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .16em;
+}
+
+.vehicle-page__header h1 {
+    margin: .55rem 0 .5rem;
+    color: #171717;
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 750;
+    letter-spacing: -.045em;
+    line-height: 1.1;
+}
+
+.vehicle-page__header p {
+    max-width: 560px;
+    margin: 0;
+    color: #686868;
+    font-size: 1rem;
+    line-height: 1.65;
+}
+
+.vehicle-form {
+    padding: clamp(1.25rem, 4vw, 2.25rem);
+    border: 1px solid rgba(23, 23, 23, .1);
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 18px 55px rgba(0, 0, 0, .08);
+}
+
+.vehicle-form__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.35rem 1.25rem;
+}
+
+.vehicle-field {
+    display: grid;
+    align-content: start;
+    gap: .55rem;
+    color: #272727;
+    font-size: .9rem;
+    font-weight: 650;
+}
+
+.vehicle-field[hidden] {
+    display: none !important;
+}
+
+.vehicle-field--wide {
+    grid-column: 1 / -1;
+}
+
+.vehicle-field > span small {
+    margin-left: .25rem;
+    color: #858585;
+    font-size: .78rem;
+    font-weight: 450;
+}
+
+.vehicle-field input {
+    width: 100%;
+    min-height: 48px;
+    padding: .75rem .9rem;
+    border: 1px solid #dededb;
+    border-radius: 9px;
+    outline: none;
+    background: #fff;
+    color: #171717;
+    font: inherit;
+    font-size: .95rem;
+    font-weight: 450;
+    transition: border-color .18s ease, box-shadow .18s ease;
+}
+
+.vehicle-field select,
+.vehicle-field textarea {
+    width: 100%;
+    min-height: 48px;
+    padding: .75rem .9rem;
+    border: 1px solid #dededb;
+    border-radius: 9px;
+    outline: none;
+    background: #fff;
+    color: #171717;
+    font: inherit;
+    font-size: .95rem;
+    font-weight: 450;
+    transition: border-color .18s ease, box-shadow .18s ease;
+}
+
+.vehicle-field textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.vehicle-field__hint {
+    color: #777;
+    font-size: .8rem;
+    font-weight: 450;
+    line-height: 1.45;
+}
+
+.vehicle-photo-preview {
+    width: min(100%, 320px);
+    max-height: 220px;
+    aspect-ratio: 16 / 10;
+    border: 1px solid rgba(23, 23, 23, .1);
+    border-radius: 12px;
+    background: #f3f2f0;
+    object-fit: cover;
+}
+
+.vehicle-photo-remove {
+    display: inline-flex;
+    width: fit-content;
+    align-items: center;
+    gap: .5rem;
+    color: #686868;
+    font-size: .84rem;
+    font-weight: 500;
+}
+
+.vehicle-photo-remove input {
+    width: 1rem;
+    min-height: 1rem;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    accent-color: #df211d;
+}
+
+.vehicle-field select:focus,
+.vehicle-field textarea:focus {
+    border-color: #df211d;
+    box-shadow: 0 0 0 3px rgba(223, 33, 29, .12);
+}
+
+.vehicle-field input::placeholder {
+    color: #a3a3a0;
+}
+
+.vehicle-field input:focus {
+    border-color: #df211d;
+    box-shadow: 0 0 0 3px rgba(223, 33, 29, .12);
+}
+
+.vehicle-field__input-wrap {
+    position: relative;
+}
+
+.vehicle-field__input-wrap input {
+    padding-right: 3rem;
+}
+
+.vehicle-field__input-wrap > span {
+    position: absolute;
+    top: 50%;
+    right: .9rem;
+    color: #858585;
+    font-size: .85rem;
+    font-weight: 500;
+    transform: translateY(-50%);
+}
+
+.expense-field__amount > span {
+    right: auto;
+    left: .9rem;
+}
+
+.expense-field__amount input {
+    padding-right: .9rem;
+    padding-left: 3rem;
+}
+
+.expense-field__liters input {
+    padding-right: 2.25rem;
+}
+
+.expense-fuel__hint {
+    color: #777;
+    font-size: .78rem;
+    font-weight: 450;
+    line-height: 1.45;
+}
+
+.expense-full-tank {
+    display: grid;
+    min-height: 48px;
+    grid-template-columns: 18px minmax(0, 1fr);
+    align-content: center;
+    align-items: center;
+    column-gap: .55rem;
+    color: #272727;
+    font-size: .9rem;
+    font-weight: 650;
+}
+
+.expense-full-tank[hidden] {
+    display: none !important;
+}
+
+.expense-full-tank input {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    accent-color: #df211d;
+}
+
+.expense-full-tank .vehicle-field__error {
+    grid-column: 1 / -1;
+}
+
+.expense-page__header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.expense-summary {
+    display: grid;
+    justify-items: start;
+    gap: .3rem;
+    margin-bottom: 1rem;
+    padding: 1.25rem 1.5rem;
+    border: 1px solid rgba(23, 23, 23, .1);
+    border-radius: 14px;
+    background: #fff;
+}
+
+.expense-summary__label,
+.expense-summary__count {
+    color: #777;
+    font-size: .82rem;
+}
+
+.expense-summary > strong {
+    color: #202020;
+    font-size: 1.7rem;
+    letter-spacing: -.03em;
+}
+
+.expense-list {
+    display: grid;
+    gap: .75rem;
+}
+
+.expense-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.15rem;
+    border: 1px solid rgba(23, 23, 23, .1);
+    border-radius: 13px;
+    background: #fff;
+}
+
+.expense-card__icon {
+    display: grid;
+    width: 44px;
+    height: 44px;
+    flex: 0 0 44px;
+    place-items: center;
+    border-radius: 12px;
+    background: #fff0ef;
+    color: #df211d;
+    font-size: .85rem;
+    font-weight: 800;
+}
+
+.expense-card__details {
+    min-width: 0;
+    flex: 1;
+}
+
+.expense-card__heading {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .45rem .65rem;
+}
+
+.expense-card__heading h2 {
+    margin: 0;
+    color: #202020;
+    font-size: .98rem;
+    font-weight: 750;
+}
+
+.expense-card__category {
+    padding: .2rem .5rem;
+    border-radius: 999px;
+    background: #f3f2f0;
+    color: #686868;
+    font-size: .7rem;
+    font-weight: 650;
+}
+
+.expense-card__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35rem .9rem;
+    margin-top: .35rem;
+    color: #777;
+    font-size: .8rem;
+}
+
+.expense-card__fuel-full {
+    padding: .08rem .4rem;
+    border-radius: 999px;
+    background: #fff0ef;
+    color: #bf1d19;
+    font-size: .72rem;
+    font-weight: 700;
+}
+
+.fuel-consumption {
+    display: grid;
+    gap: 1rem;
+    margin: 1.25rem 0 1.5rem;
+    padding: clamp(1.15rem, 3vw, 1.6rem);
+    border: 1px solid rgba(23, 23, 23, .1);
+    border-radius: 14px;
+    background: #fff;
+}
+
+.fuel-consumption__heading h2 {
+    margin: .25rem 0;
+    color: #202020;
+    font-size: 1.2rem;
+    font-weight: 750;
+}
+
+.fuel-consumption__heading p,
+.fuel-consumption__interval-detail,
+.fuel-consumption__chart-hint,
+.fuel-consumption__empty p {
+    margin: 0;
+    color: #777;
+    font-size: .85rem;
+    line-height: 1.5;
+}
+
+.fuel-consumption__metrics {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .75rem;
+}
+
+.fuel-consumption__metric {
+    display: grid;
+    align-content: start;
+    gap: .25rem;
+    padding: 1rem;
+    border: 1px solid #eee9e8;
+    border-radius: 11px;
+    background: #fffafa;
+}
+
+.fuel-consumption__metric > span,
+.fuel-consumption__metric > small {
+    color: #777;
+    font-size: .78rem;
+    line-height: 1.45;
+}
+
+.fuel-consumption__metric > strong {
+    color: #202020;
+    font-size: 1.45rem;
+    letter-spacing: -.03em;
+}
+
+.fuel-consumption__chart-wrap {
+    margin-top: .35rem;
+    padding-top: 1rem;
+    border-top: 1px solid #eee9e8;
+}
+
+.fuel-consumption__chart-wrap h3 {
+    margin: 0 0 .8rem;
+    color: #292929;
+    font-size: .95rem;
+    font-weight: 700;
+}
+
+.fuel-consumption__chart {
+    position: relative;
+    width: 100%;
+    height: clamp(220px, 30vw, 320px);
+}
+
+.fuel-consumption__chart canvas {
+    max-width: 100%;
+}
+
+.fuel-consumption__empty {
+    padding: 1rem;
+    border-radius: 10px;
+    background: #f7f6f5;
+}
+
+.expense-card__notes {
+    margin: .5rem 0 0;
+    color: #686868;
+    font-size: .82rem;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.expense-card__amount {
+    flex: 0 0 auto;
+    color: #202020;
+    font-size: 1rem;
+    white-space: nowrap;
+}
+
+.expense-card__actions {
+    display: flex;
+    align-items: center;
+    flex: 0 0 auto;
+    gap: .5rem;
+}
+
+.expense-card__action {
+    display: inline-flex;
+    min-height: 34px;
+    align-items: center;
+    justify-content: center;
+    padding: .4rem .6rem;
+    border: 1px solid #e6e2e1;
+    border-radius: 7px;
+    background: #fff;
+    color: #3d3d3d;
+    cursor: pointer;
+    font: inherit;
+    font-size: .78rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.expense-card__action:hover {
+    border-color: #df211d;
+    color: #c31d19;
+}
+
+.expense-card__action--danger {
+    color: #a51d18;
+}
+
+.expense-card__actions form {
+    margin: 0;
+}
+
+.expense-attachments__hint {
+    color: var(--text-muted, #737373);
+    font-size: 0.875rem;
+}
+
+.expense-attachments__list {
+    display: grid;
+    gap: 0.65rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.expense-attachments__list li {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.expense-attachments__list a {
+    color: var(--accent, #e21b1b);
+    overflow-wrap: anywhere;
+}
+
+.expense-attachments__list li > span {
+    color: var(--text-muted, #737373);
+    font-size: 0.875rem;
+}
+
+.expense-attachments__remove {
+    background: transparent;
+    border: 0;
+    color: var(--accent, #e21b1b);
+    cursor: pointer;
+    font: inherit;
+    padding: 0;
+}
+
+.expense-overview__container {
+    width: min(100%, 1120px);
+}
+
+.expense-overview__header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.expense-overview__filters {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: end;
+    gap: 1.1rem;
+    margin-bottom: 2rem;
+}
+
+.expense-overview__filter-actions {
+    display: flex;
+    grid-column: 1 / -1;
+    align-items: center;
+    gap: 1rem;
+}
+
+.expense-overview__summary {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin: -0.5rem 0 2rem;
+}
+
+.expense-overview__summary > div {
+    display: grid;
+    gap: .4rem;
+    padding: 1.1rem 1.25rem;
+    border: 1px solid rgba(23, 23, 23, .1);
+    border-radius: 13px;
+    background: #fff;
+}
+
+.expense-overview__summary span {
+    color: #686868;
+    font-size: .85rem;
+}
+
+.expense-overview__summary strong {
+    color: #202020;
+    font-size: 1.45rem;
+    font-weight: 750;
+}
+
+.expense-analysis {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(280px, 1fr);
+    gap: 1rem;
+    margin: 0 0 2rem;
+}
+
+.expense-analysis--single {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.expense-analysis__card {
+    min-width: 0;
+    padding: 1.25rem 1.4rem 1.4rem;
+    border: 1px solid rgba(23, 23, 23, .1);
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, .045);
+}
+
+.expense-analysis__heading h2 {
+    margin: .35rem 0 1rem;
+    color: #202020;
+    font-size: 1.12rem;
+    font-weight: 750;
+}
+
+.expense-analysis__canvas {
+    position: relative;
+    height: 250px;
+}
+
+.expense-analysis__canvas--vehicles {
+    height: 270px;
+}
+
+.expense-analysis__empty {
+    display: grid;
+    min-height: 220px;
+    margin: 0;
+    place-items: center;
+    color: #777;
+    font-size: .9rem;
+    text-align: center;
+}
+
+.expense-overview__clear {
+    color: #686868;
+    font-size: .88rem;
+    font-weight: 650;
+}
+
+.expense-overview__clear:hover {
+    color: #df211d;
+}
+
+.expense-overview__results-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: .8rem;
+}
+
+.expense-overview__results-heading h2 {
+    margin: 0;
+    color: #202020;
+    font-size: 1.2rem;
+    font-weight: 750;
+}
+
+.expense-overview__results-heading span {
+    color: #777;
+    font-size: .85rem;
+}
+
+.expense-overview__pagination {
+    margin-top: 1.25rem;
+}
+
+.expense-attachments__list--compact {
+    margin-top: 0.75rem;
+}
+
+.reminder-list {
+    display: grid;
+    gap: .8rem;
+}
+
+.reminder-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.15rem 1.25rem;
+    border: 1px solid rgba(23, 23, 23, .1);
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 10px 32px rgba(0, 0, 0, .045);
+}
+
+.reminder-card--completed {
+    background: #fcfcfb;
+}
+
+.reminder-card__mark {
+    display: grid;
+    width: 46px;
+    height: 46px;
+    flex: 0 0 46px;
+    place-items: center;
+    border-radius: 12px;
+    background: #fff0ef;
+    color: #df211d;
+    font-size: 1.5rem;
+}
+
+.reminder-card--completed .reminder-card__mark {
+    background: #f0f0ed;
+    color: #73736f;
+}
+
+.reminder-card__content {
+    min-width: 0;
+    flex: 1;
+}
+
+.reminder-card__title-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .5rem .75rem;
+}
+
+.reminder-card__title-row h2 {
+    margin: 0;
+    color: #202020;
+    font-size: 1rem;
+    font-weight: 750;
+}
+
+.reminder-status {
+    padding: .22rem .55rem;
+    border-radius: 999px;
+    background: #fff3df;
+    color: #875b10;
+    font-size: .7rem;
+    font-weight: 700;
+}
+
+.reminder-status--completed {
+    background: #edf5ee;
+    color: #397347;
+}
+
+.reminder-status--overdue {
+    background: #ffe8e6;
+    color: #b42318;
+}
+
+.reminder-status--due_today {
+    background: #fff0df;
+    color: #9a5700;
+}
+
+.reminder-status--upcoming {
+    background: #fff3df;
+    color: #875b10;
+}
+
+.reminder-status--on_track {
+    background: #edf4ff;
+    color: #315c91;
+}
+
+.dashboard-reminder-list .dashboard-expense {
+    gap: .8rem;
+}
+
+.dashboard-reminder__link {
+    color: #b91c1c;
+    font-size: .82rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.reminder-card__criteria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem 1rem;
+    margin-top: .45rem;
+    color: #696969;
+    font-size: .82rem;
+}
+
+.reminder-card__vehicle {
+    margin: .25rem 0 0;
+    color: #777;
+    font-size: .8rem;
+}
+
+.reminder-card__vehicle a:hover {
+    color: #c31d19;
+    text-decoration: underline;
+}
+
+.reminder-card__notes {
+    margin: .5rem 0 0;
+    color: #777;
+    font-size: .82rem;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.reminder-card__actions {
+    display: flex;
+    align-items: center;
+    flex: 0 0 auto;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: .45rem;
+}
+
+.reminder-card__actions form {
+    margin: 0;
+}
+
+.reminder-form__hint {
+    margin: -.7rem 0 0;
+    color: #777;
+    font-size: .82rem;
+    font-weight: 450;
+}
+
+.vehicle-field__error {
+    color: #c3201b;
+    font-size: .8rem;
+    font-weight: 500;
+}
+
+.vehicle-form__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #ededeb;
+}
+
+.vehicle-form__footer p {
+    margin: 0;
+    color: #777;
+    font-size: .82rem;
+    line-height: 1.5;
+}
+
+.vehicle-button {
+    display: inline-flex;
+    min-height: 48px;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    padding: .75rem 1.1rem;
+    border: 0;
+    border-radius: 9px;
+    background: #df211d;
+    color: #fff;
+    cursor: pointer;
+    font: inherit;
+    font-size: .9rem;
+    font-weight: 700;
+    transition: background .18s ease, transform .18s ease;
+}
+
+.vehicle-button:hover {
+    background: #bf1d19;
+    transform: translateY(-1px);
+}
+
+.vehicle-button:disabled {
+    cursor: wait;
+    opacity: .7;
+    transform: none;
+}
+
+.vehicle-notice {
+    margin: 0 0 1rem;
+    padding: .85rem 1rem;
+    border: 1px solid #b7dfc3;
+    border-radius: 9px;
+    background: #effaf2;
+    color: #216b37;
+    font-size: .9rem;
+}
+
+.vehicle-garage__header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.vehicle-garage__add {
+    flex: 0 0 auto;
+    margin-bottom: .1rem;
+}
+
+.vehicle-garage__summary {
+    margin: 0 0 .8rem;
+    color: #777;
+    font-size: .85rem;
+}
+
+.vehicle-list {
+    display: grid;
+    gap: .85rem;
+}
+
+.vehicle-card {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.15rem 1.25rem;
+    border: 1px solid rgba(23, 23, 23, .1);
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 10px 32px rgba(0, 0, 0, .045);
+}
+
+.vehicle-card__mark {
+    display: grid;
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+    place-items: center;
+    border-radius: 12px;
+    background: #fff0ef;
+    color: #df211d;
+    font-size: 1.25rem;
+    font-weight: 800;
+}
+
+.vehicle-card__photo {
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+    border-radius: 12px;
+    background: #f3f2f0;
+    object-fit: cover;
+}
+
+.expense-vehicle-photo {
+    display: block;
+    width: 76px;
+    height: 60px;
+    margin-top: .9rem;
+    border: 1px solid rgba(23, 23, 23, .1);
+    border-radius: 10px;
+    background: #f3f2f0;
+    object-fit: cover;
+}
+
+.expense-page__header-actions {
+    display: flex;
+    flex: 0 0 auto;
+    flex-wrap: wrap;
+    gap: .65rem;
+}
+
+.vehicle-button--secondary {
+    border: 1px solid #dededb;
+    background: #fff;
+    color: #292929;
+}
+
+.vehicle-button--secondary:hover {
+    border-color: #df211d;
+    background: #fff7f6;
+    color: #bd1c18;
+}
+
+.odometer-page .vehicle-page__container {
+    width: min(100%, 920px);
+}
+
+.odometer-entry-panel {
+    margin-bottom: 2.5rem;
+    padding: clamp(1.2rem, 3vw, 1.8rem);
+    border: 1px solid rgba(23, 23, 23, .1);
+    border-radius: 15px;
+    background: #fff;
+}
+
+.odometer-section-heading {
+    margin-bottom: 1.2rem;
+}
+
+.odometer-section-heading h2 {
+    margin: .3rem 0;
+    color: #202020;
+    font-size: 1.25rem;
+    font-weight: 750;
+}
+
+.odometer-section-heading p {
+    margin: 0;
+    color: #777;
+    font-size: .88rem;
+    line-height: 1.5;
+}
+
+.odometer-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: end;
+    gap: 1rem;
+}
+
+.odometer-form__notes {
+    grid-column: 1 / -1;
+}
+
+.odometer-form .vehicle-button {
+    justify-self: start;
+}
+
+.odometer-history {
+    margin-top: 2.5rem;
+}
+
+.odometer-chart-panel {
+    margin-top: 2rem;
+    padding: clamp(1.2rem, 3vw, 1.8rem);
+    border: 1px solid rgba(23, 23, 23, .1);
+    border-radius: 15px;
+    background: #fff;
+}
+
+.odometer-chart-container {
+    position: relative;
+    width: 100%;
+    height: clamp(240px, 34vw, 360px);
+}
+
+.odometer-chart-container canvas {
+    max-width: 100%;
+}
+
+.odometer-reading-list {
+    display: grid;
+    gap: .7rem;
+}
+
+.odometer-reading {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: .75rem 1.2rem;
+    padding: 1rem 1.15rem;
+    border: 1px solid rgba(23, 23, 23, .1);
+    border-radius: 13px;
+    background: #fff;
+}
+
+.odometer-reading__main {
+    min-width: 0;
+}
+
+.odometer-reading__source {
+    display: inline-flex;
+    padding: .2rem .55rem;
+    border-radius: 999px;
+    background: #f0f0ee;
+    color: #606060;
+    font-size: .7rem;
+    font-weight: 700;
+}
+
+.odometer-reading__source--manual {
+    background: #fff0ef;
+    color: #c51e19;
+}
+
+.odometer-reading__main h3 {
+    margin: .35rem 0 .15rem;
+    color: #202020;
+    font-size: 1.2rem;
+    font-weight: 750;
+}
+
+.odometer-reading__main p {
+    margin: 0;
+    color: #696969;
+    font-size: .84rem;
+    line-height: 1.5;
+}
+
+.odometer-reading__main .odometer-reading__notes {
+    margin-top: .4rem;
+    overflow-wrap: anywhere;
+}
+
+.odometer-reading__distance {
+    color: #5f5f5f;
+    font-size: .83rem;
+    font-weight: 650;
+    text-align: right;
+}
+
+.odometer-reading__warning {
+    color: #bd1c18;
+}
+
+.odometer-reading__actions {
+    display: flex;
+    grid-column: 1 / -1;
+    justify-content: flex-end;
+    gap: .5rem;
+}
+
+.odometer-reading__actions form {
+    margin: 0;
+}
+
+.odometer-reading__delete {
+    cursor: pointer;
+}
+
+.odometer-empty {
+    padding: 1.4rem;
+    border: 1px dashed #d7d7d3;
+    border-radius: 13px;
+    background: #fff;
+}
+
+.odometer-empty h3 {
+    margin: 0 0 .3rem;
+    color: #202020;
+    font-size: 1rem;
+}
+
+.odometer-empty p {
+    margin: 0;
+    color: #777;
+    font-size: .88rem;
+}
+
+.odometer-edit-form {
+    display: grid;
+    gap: 1.2rem;
+}
+
+.vehicle-card__details {
+    min-width: 0;
+    flex: 1;
+}
+
+.vehicle-card__details h2 {
+    overflow: hidden;
+    margin: 0;
+    color: #202020;
+    font-size: 1.05rem;
+    font-weight: 750;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.vehicle-card__subtitle {
+    margin: .2rem 0 0;
+    color: #696969;
+    font-size: .88rem;
+}
+
+.vehicle-card__subtitle span {
+    padding: 0 .15rem;
+    color: #a0a0a0;
+}
+
+.vehicle-card__meta {
+    margin-top: .5rem;
+    color: #777;
+    font-size: .8rem;
+}
+
+.vehicle-card__actions {
+    display: flex;
+    flex: 0 0 auto;
+    flex-wrap: wrap;
+    min-width: 0;
+    gap: .5rem;
+}
+
+.vehicle-card__edit {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    padding: .6rem .75rem;
+    border: 1px solid #e6e2e1;
+    border-radius: 8px;
+    color: #3d3d3d;
+    font-size: .85rem;
+    font-weight: 700;
+    transition: border-color .18s ease, color .18s ease, background .18s ease;
+}
+
+.vehicle-card__edit:hover {
+    border-color: #df211d;
+    background: #fff8f7;
+    color: #c31d19;
+}
+
+.vehicle-empty {
+    display: grid;
+    justify-items: center;
+    padding: clamp(2rem, 6vw, 4rem) 1.5rem;
+    border: 1px dashed #d8d5d2;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, .75);
+    text-align: center;
+}
+
+.vehicle-empty__icon {
+    display: grid;
+    width: 54px;
+    height: 54px;
+    place-items: center;
+    border-radius: 16px;
+    background: #fff0ef;
+    color: #df211d;
+    font-size: 1.8rem;
+    line-height: 1;
+}
+
+.vehicle-empty h2 {
+    margin: 1rem 0 .35rem;
+    color: #202020;
+    font-size: 1.25rem;
+    font-weight: 750;
+}
+
+.vehicle-empty p {
+    max-width: 420px;
+    margin: 0 0 1.25rem;
+    color: #696969;
+    font-size: .92rem;
+    line-height: 1.6;
+}
+
+@media (max-width: 720px) {
+    .expense-overview__header {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .expense-overview__header .vehicle-button {
+        width: 100%;
+    }
+
+    .expense-overview__filters {
+        grid-template-columns: 1fr;
+    }
+
+    .expense-overview__filter-actions {
+        grid-column: auto;
+    }
+
+    .expense-overview__results-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: .25rem;
+    }
+
+    .expense-overview__summary {
+        grid-template-columns: 1fr;
+    }
+
+    .expense-analysis {
+        grid-template-columns: 1fr;
+    }
+
+    .fuel-consumption__metrics {
+        grid-template-columns: 1fr;
+    }
+
+    .vehicle-page {
+        padding-top: 1.5rem;
+    }
+
+    .vehicle-form__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .vehicle-field--wide {
+        grid-column: auto;
+    }
+
+    .vehicle-form__footer {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .vehicle-button {
+        width: 100%;
+    }
+
+    .vehicle-garage__header {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .expense-page__header {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .expense-page__header .vehicle-button {
+        width: 100%;
+    }
+
+    .expense-page__header-actions {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .vehicle-garage__add {
+        width: 100%;
+    }
+
+    .vehicle-card {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .vehicle-card__actions {
+        width: calc(100% - 64px);
+        flex: 1 1 calc(100% - 64px);
+        margin-left: 64px;
+        justify-content: flex-start;
+    }
+
+    .vehicle-card__actions .vehicle-card__edit {
+        max-width: 100%;
+        white-space: nowrap;
+    }
+
+    .odometer-form {
+        grid-template-columns: 1fr;
+    }
+
+    .odometer-form__notes {
+        grid-column: auto;
+    }
+
+    .odometer-form .vehicle-button {
+        width: 100%;
+    }
+
+    .odometer-reading {
+        grid-template-columns: 1fr;
+    }
+
+    .odometer-reading__distance {
+        text-align: left;
+    }
+
+    .odometer-reading__actions {
+        justify-content: flex-start;
+    }
+
+    .expense-card {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .expense-card__amount {
+        margin-left: 0;
+    }
+
+    .expense-card__actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+
+    .reminder-card {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .reminder-card__actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+}

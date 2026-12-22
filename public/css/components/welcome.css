@@ -1,0 +1,330 @@
+.welcome-page {
+    background:
+        radial-gradient(ellipse at 76% 43%, rgba(223, 33, 29, 0.08), transparent 34rem),
+        var(--color-paper);
+}
+
+.shell {
+    width: min(1180px, calc(100% - 64px));
+    margin: 0 auto;
+}
+
+.topbar {
+    display: flex;
+    min-height: 92px;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--color-line);
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -0.06em;
+}
+
+.brand img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.brand span em {
+    color: var(--color-accent);
+    font-style: normal;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-link {
+    padding: 12px 16px;
+    color: #444;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.nav-link:hover {
+    color: var(--color-accent);
+}
+
+.button {
+    display: inline-flex;
+    min-height: 48px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 0 21px;
+    border: 1px solid var(--color-ink);
+    border-radius: 8px;
+    background: var(--color-ink);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    transition: transform 0.18s ease, background 0.18s ease;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+    border-color: var(--color-accent);
+    background: var(--color-accent);
+}
+
+.button.secondary {
+    border-color: var(--color-line);
+    background: transparent;
+    color: var(--color-ink);
+}
+
+.button.secondary:hover {
+    border-color: var(--color-accent);
+    background: #fff;
+    color: var(--color-accent);
+}
+
+.hero {
+    display: grid;
+    min-height: 650px;
+    grid-template-columns: 0.94fr 1.06fr;
+    align-items: center;
+    gap: 30px;
+    padding: 76px 0 92px;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--color-accent);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.eyebrow::before {
+    width: 28px;
+    height: 2px;
+    background: var(--color-accent);
+    content: "";
+}
+
+.welcome-page h1 {
+    max-width: 580px;
+    margin: 22px 0 18px;
+    font-size: clamp(48px, 6.2vw, 78px);
+    line-height: 0.99;
+    letter-spacing: -0.075em;
+}
+
+.welcome-page h1 span {
+    color: var(--color-accent);
+}
+
+.intro {
+    max-width: 480px;
+    margin: 0;
+    color: var(--color-muted);
+    font-size: 17px;
+    line-height: 1.75;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 32px;
+}
+
+.note {
+    margin-top: 26px;
+    color: #858585;
+    font-size: 12px;
+}
+
+.visual {
+    position: relative;
+    display: grid;
+    min-width: 0;
+    place-items: center;
+    isolation: isolate;
+}
+
+.visual::before,
+.visual::after {
+    position: absolute;
+    z-index: -1;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    content: "";
+}
+
+.visual::before {
+    width: min(92%, 530px);
+    border: 1px solid rgba(23, 23, 23, 0.08);
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.96) 0 44%, rgba(255, 255, 255, 0.42) 68%, transparent 69%);
+}
+
+.visual::after {
+    width: min(65%, 365px);
+    border: 1px dashed rgba(223, 33, 29, 0.2);
+}
+
+.car-logo {
+    display: block;
+    width: min(100%, 570px);
+    height: auto;
+    filter: drop-shadow(0 28px 30px rgba(23, 23, 23, 0.12));
+}
+
+.badge {
+    position: absolute;
+    right: 1%;
+    bottom: 12%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 18px;
+    border: 1px solid rgba(23, 23, 23, 0.08);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 15px 40px rgba(23, 23, 23, 0.08);
+    backdrop-filter: blur(10px);
+}
+
+.badge-mark {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    place-items: center;
+    border-radius: 10px;
+    background: #fff0ef;
+    color: var(--color-accent);
+    font-size: 20px;
+}
+
+.badge strong,
+.badge small {
+    display: block;
+}
+
+.badge strong {
+    font-size: 13px;
+}
+
+.badge small {
+    margin-top: 3px;
+    color: var(--color-muted);
+    font-size: 11px;
+}
+
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 22px 0 28px;
+    border-top: 1px solid var(--color-line);
+    color: #858585;
+    font-size: 12px;
+}
+
+.bottom strong {
+    color: var(--color-ink);
+}
+
+@media (max-width: 760px) {
+    .shell {
+        width: min(calc(100% - 36px), 560px);
+    }
+
+    .topbar {
+        min-height: 76px;
+    }
+
+    .nav {
+        gap: 2px;
+    }
+
+    .nav-link {
+        padding: 10px;
+    }
+
+    .nav .button {
+        min-height: 42px;
+        padding: 0 13px;
+    }
+
+    .hero {
+        min-height: 0;
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding: 64px 0 60px;
+    }
+
+    .welcome-page h1 {
+        max-width: 520px;
+        font-size: clamp(48px, 13vw, 72px);
+    }
+
+    .intro {
+        font-size: 16px;
+    }
+
+    .visual {
+        min-height: 330px;
+        margin-top: 12px;
+    }
+
+    .car-logo {
+        width: min(100%, 500px);
+    }
+
+    .badge {
+        right: 0;
+        bottom: 2%;
+    }
+
+    .bottom {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
+
+@media (max-width: 430px) {
+    .brand {
+        gap: 8px;
+        font-size: 17px;
+    }
+
+    .brand img {
+        width: 36px;
+        height: 36px;
+    }
+
+    .nav-link {
+        display: none;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+
+    .actions .button {
+        width: 100%;
+    }
+
+    .visual {
+        min-height: 270px;
+    }
+
+    .badge {
+        transform: scale(0.9);
+        transform-origin: right bottom;
+    }
+}
