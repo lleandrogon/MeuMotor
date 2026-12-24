@@ -100,6 +100,7 @@ WORKDIR /var/www/html
 COPY --from=dependencies /var/www/html/app ./app
 COPY --from=dependencies /var/www/html/artisan ./artisan
 COPY --from=dependencies /var/www/html/bootstrap ./bootstrap
+COPY --from=dependencies /var/www/html/composer.json ./composer.json
 COPY --from=dependencies /var/www/html/config ./config
 COPY --from=dependencies /var/www/html/database ./database
 COPY --from=dependencies /var/www/html/lang ./lang
