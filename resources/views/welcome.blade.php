@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f8f8f6">
     <title>{{ config('app.name', 'MeuMotor') }}</title>
+    <link rel="icon" type="image/png" href="{{ asset('images/minha-logo.png') }}">
     @fluxAppearance
     <link rel="stylesheet" href="{{ asset('css/styles.css') }}">
     <link rel="stylesheet" href="{{ asset('css/components/welcome.css') }}">
